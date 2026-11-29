@@ -77,7 +77,16 @@
     .harmonculus-actions .guide-actions { align-items: flex-start; margin-top: 0; }
     .harmonculus-purchase { flex: 1 1 min-content; }
     .harmonculus-purchase .text-link { white-space: nowrap; }
-    .harmonculus-purchase p { color: var(--muted); }
+
+    .harmonculus-small-print {
+      max-width: 74ch;
+      margin-block-start: 1rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+      line-height: 1.5;
+    }
+
+    .harmonculus-small-print small { font-size: inherit; }
 
     .harmonculus-kits, .harmonculus-demos {
       padding-block: clamp(1.75rem, 4vw, 3rem);
@@ -194,7 +203,6 @@
           <a class="primary-link" href="#installation-guide">Download now <span aria-hidden="true">↓</span></a>
           <div class="harmonculus-purchase">
             <a class="text-link" aria-describedby="purchase-price purchase-includes" href="https://ruminantaudioworks.moonbase.sh/buy/harmonculus">Buy Harmonculus <span aria-hidden="true">→</span></a>
-            <p><small>Payment processing and licensing services provided by <a href="https://moonbase.sh/">Moonbase.sh</a>.</small></p>
           </div>
         </div>
         <div class="raw-email-prompt" data-raw-email-prompt hidden>
@@ -204,7 +212,8 @@
         <p id="purchase-price" class="product-support">Early Access costs £24 as a one-off purchase. The standard price after Early Access will be £49.</p>
         <p id="purchase-includes" class="product-support">One purchase includes MPC and desktop (macOS, Windows and Linux).</p>
         <p class="product-support"><a href="https://taype.ruminantaudioworks.com/harmonculus/eula/">Read the licence terms</a></p>
-        <a class="text-link" href="https://taype.ruminantaudioworks.com/harmonculus/">Harmonculus for desktop <span aria-hidden="true">→</span></a>
+        <p class="harmonculus-small-print"><small>Payment processing and licensing services provided by <a href="https://moonbase.sh/">Moonbase.sh</a>. Harmonculus accounts, trials and reviews are for people aged 16 or over.</small></p>
+        <a class="primary-link" href="https://taype.ruminantaudioworks.com/harmonculus/">Harmonculus for desktop <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
