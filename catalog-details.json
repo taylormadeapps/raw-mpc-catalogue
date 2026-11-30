@@ -112,6 +112,14 @@
         {
           "sha256": "009049aa4c761bae916c55d7063e41b0f0afe6830d1c81ae2fd7674eac6bce4a",
           "version": "0.5.0.1"
+        },
+        {
+          "sha256": "1859e48190a8bf9f39299a2ad6054c1c10391b49d8729ca3f03ebb9874a9bacc",
+          "version": "0.5.1.1"
+        },
+        {
+          "sha256": "c302bb4e78c1aeb0592d49f026624abcea3fb8cca66034eb18066975f4b77dbd",
+          "version": "0.5.1.1"
         }
       ]
     }
