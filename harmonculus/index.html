@@ -190,6 +190,37 @@
     @media (max-width: 39rem) {
       .faceplate-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
+
+    /* Affiliate referral consent, shown only for a ?ref= link (shared referral.js). */
+    .referral-consent {
+      display: grid;
+      gap: 0.8rem;
+      max-width: 45rem;
+      margin-top: 1.5rem;
+      padding: 1.25rem;
+      background: var(--community-panel);
+      border-left: 3px solid var(--accent);
+      border-radius: 0.35rem;
+    }
+    .referral-consent[hidden] { display: none; }
+    .referral-consent h2 { margin: 0; font-size: 1.05rem; }
+    .referral-consent p { margin: 0; color: var(--muted); line-height: 1.6; }
+    .referral-consent a { color: var(--accent); text-underline-offset: 3px; }
+    .referral-consent-status:empty { display: none; }
+    .referral-consent-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .referral-consent-actions button {
+      min-height: 2.75rem;
+      padding: 0.6rem 1rem;
+      border: 1px solid var(--accent);
+      border-radius: 0.35rem;
+      background: transparent;
+      color: var(--accent);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .referral-consent-actions button:hover { background: var(--accent); color: var(--background); }
+    .referral-consent-actions button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
   </style>
   <link rel="stylesheet" href="../assets/analytics.css">
   <script defer src="../assets/analytics.js"></script>
@@ -197,6 +228,10 @@
   <!-- Shared with the desktop page. Update the integrity hash when publishing changes to vault.js. -->
   <script defer src="https://taype.ruminantaudioworks.com/harmonculus/vault.js"
           integrity="sha384-9SZIXMhwxp2EVkdyP6/te/lzIw9lPVJz4XxGyMKFRhKZKMIhbwQb7MauJExAy45q"
+          crossorigin="anonymous"></script>
+  <!-- Shared with the desktop page. Update the integrity hash when publishing changes to referral.js. -->
+  <script defer src="https://taype.ruminantaudioworks.com/harmonculus/referral.js"
+          integrity="sha384-Kh4a9bL9u9LuW/D6IgYY/BNZQUuZpOO/COrUZlNn3LAWrpGybHnEgawLRA8Qda21"
           crossorigin="anonymous"></script>
 </head>
 <body>
@@ -213,6 +248,18 @@
   </header>
 
   <main id="main" tabindex="-1">
+    <div class="wrap">
+      <section id="referral-consent" class="referral-consent" aria-labelledby="referral-consent-title" data-error-text="This browser did not accept the referral cookie. You can continue without it." hidden>
+        <h2 id="referral-consent-title">Support the person who sent you</h2>
+        <p>This is an affiliate link. With your permission, we will keep the referral code in a cookie on this browser for 90 days, so the person who sent you can earn commission if you buy Harmonculus here or on the desktop site. It costs you nothing.</p>
+        <p><a href="https://taype.ruminantaudioworks.com/site-data/#harmonculus-affiliate-tracking" target="_blank" rel="noopener noreferrer">How affiliate tracking works</a></p>
+        <p class="referral-consent-status" data-referral-status role="status" aria-live="polite"></p>
+        <div class="referral-consent-actions">
+          <button type="button" data-referral-allow>Allow referral tracking</button>
+          <button type="button" data-referral-decline>Continue without tracking</button>
+        </div>
+      </section>
+    </div>
     <section class="wrap harmonculus-hero" aria-labelledby="product-name">
       <div class="harmonculus-copy">
         <img class="harmonculus-shell" src="../assets/harmonculus-shell.webp" alt="" width="96" height="96">
