@@ -128,6 +128,14 @@
         {
           "sha256": "631c246eacfe69babc916fe3d43b35ed497ae7aa9b61460ba9246a63e2cf4059",
           "version": "0.6.1.1"
+        },
+        {
+          "sha256": "213931f0df16196f2c916187605f2e6289d99d430925a0f1f6d9ab177319d3fb",
+          "version": "0.6.2.1"
+        },
+        {
+          "sha256": "0ae0554c3200b93d3d6f1e3c39ceac9eb14c95a351bf1632e12fb89b4b1964f4",
+          "version": "0.6.2.1"
         }
       ]
     }
