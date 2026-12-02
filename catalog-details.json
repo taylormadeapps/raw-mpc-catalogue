@@ -120,6 +120,14 @@
         {
           "sha256": "c302bb4e78c1aeb0592d49f026624abcea3fb8cca66034eb18066975f4b77dbd",
           "version": "0.5.1.1"
+        },
+        {
+          "sha256": "9b651ef611162e97e0aa0f9a66b4c1c2642882517ef375e1859ac748bb1afe43",
+          "version": "0.6.1.1"
+        },
+        {
+          "sha256": "631c246eacfe69babc916fe3d43b35ed497ae7aa9b61460ba9246a63e2cf4059",
+          "version": "0.6.1.1"
         }
       ]
     }
