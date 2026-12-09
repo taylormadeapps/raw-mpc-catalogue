@@ -26,12 +26,12 @@
     {
       "id": "harmonculus",
       "name": "Harmonculus",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "arch": "armv7",
       "asset": {
-        "url": "https://github.com/taylormadeapps/raw-mpc-catalogue/releases/download/harmonculus-mpc-v0.7.0/Harmonculus-0.7.0-mpc-armv7.zip",
-        "size": 274600057,
-        "sha256": "7cb95b1ee5ae01cffc0351c341110cb3976e879aec1fe0640492c39139abb461"
+        "url": "https://github.com/taylormadeapps/raw-mpc-catalogue/releases/download/harmonculus-mpc-v0.7.1/Harmonculus-0.7.1-mpc-armv7.zip",
+        "size": 274605708,
+        "sha256": "f829ba066ff9f45f3e841d924c3505dc86214a40ace70ad1d54e26dfdb58fa43"
       }
     }
   ]
