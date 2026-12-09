@@ -10,6 +10,14 @@
       "library": "vintage_vocoder_fx.so",
       "releases": [
         {
+          "sha256": "747d918906028a0f51758cc3d575103a2b2be47894e361889bf49caae5b2371d",
+          "version": "1.7.1.0"
+        },
+        {
+          "sha256": "e895235f54b45d69f331c971145df04ff94139a851c958e66adc04e80004196a",
+          "version": "1.7.1.0"
+        },
+        {
           "sha256": "1962deaf2bfab78331f77f5e93f7d580c18ccc881f7bfb20d5c695166497c9f2",
           "version": "1.7.0.0"
         },
@@ -47,6 +55,14 @@
       "folder": "Ruminant Audio Works - VST - Vintage Vocoder Sender",
       "library": "vintage_vocoder_sender.so",
       "releases": [
+        {
+          "sha256": "414fcec76889e065705ae9773cbe906a5f6860371204d6de7c40e2fdef920a21",
+          "version": "1.7.1.0"
+        },
+        {
+          "sha256": "70b74dfa6d32dba6f83dbfc0666a34fb8e1d86285bb4af3833b68ed16c143927",
+          "version": "1.7.1.0"
+        },
         {
           "sha256": "09acbcda145e25463a1b2afcf742434fc3be785a625cebf7ba719bfd489f8fdb",
           "version": "1.7.0.0"
