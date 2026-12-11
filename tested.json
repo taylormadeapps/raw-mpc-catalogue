@@ -4,5 +4,7 @@
   { "id": "Harmonculus", "version": "0.7.1", "device": "MPC One+", "firmware": "3.10.1.12", "date": "2026-12-09" },
   { "id": "Vintage-Vocoder-FX", "version": "1.7.1", "device": "MPC One Gen 2", "date": "2026-12-09" },
   { "id": "Vintage-Vocoder-Sender", "version": "1.7.1", "device": "MPC One Gen 2", "date": "2026-12-09" },
-  { "id": "Harmonculus", "version": "0.7.1", "device": "MPC One Gen 2", "date": "2026-12-09" }
+  { "id": "Harmonculus", "version": "0.7.1", "device": "MPC One Gen 2", "date": "2026-12-09" },
+  { "id": "Harmonculus", "version": "0.8.0", "device": "MPC One+", "firmware": "3.10.1.12", "date": "2026-12-10" },
+  { "id": "Harmonculus", "version": "0.8.0", "device": "MPC One Gen 2", "date": "2026-12-10" }
 ]
