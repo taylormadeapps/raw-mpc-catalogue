@@ -33,6 +33,17 @@
         "size": 274796111,
         "sha256": "f680f4efa77603f61c3db9eeeb09c1fe48f951f3aad3a10ee177bfcae10e7341"
       }
+    },
+    {
+      "id": "laforge",
+      "name": "LaForge",
+      "version": "1.0.0",
+      "arch": "aarch64",
+      "asset": {
+        "url": "https://github.com/taylormadeapps/raw-mpc-catalogue/releases/download/laforge-mpc-v1.0.0/LaForge-1.0.0-mpc-aarch64.zip",
+        "size": 4074871,
+        "sha256": "5933db4a87fab80425e57c006b9c90fec820dea25f2c2a77d68fe38805794e64"
+      }
     }
   ]
 }

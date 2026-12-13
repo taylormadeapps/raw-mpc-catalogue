@@ -186,6 +186,24 @@
           "version": "0.8.0.1"
         }
       ]
+    },
+    {
+      "id": "laforge",
+      "manufacturer": "Ruminant Audio Works",
+      "kind": "effect",
+      "uid": "4c667267",
+      "folder": "Ruminant Audio Works - VST - LaForge",
+      "library": "laforge.so",
+      "releases": [
+        {
+          "sha256": "68c12e336e0538e5bc351749dd5b7de0a44b0da995811b772c4d3f97157288c8",
+          "version": "1.0.0.0"
+        },
+        {
+          "sha256": "5933db4a87fab80425e57c006b9c90fec820dea25f2c2a77d68fe38805794e64",
+          "version": "1.0.0.0"
+        }
+      ]
     }
   ]
 }

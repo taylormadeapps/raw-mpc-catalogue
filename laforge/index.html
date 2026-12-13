@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LaForge Master Limiter for Akai MPC · Ruminant Audio Works</title>
+  <meta name="description" content="Finish your mix on a standalone MPC with LaForge. Lift brings up quieter detail, Drive controls how hard you hit the limiter. Try it free for 14 days.">
+  <link rel="canonical" href="https://mpc.ruminantaudioworks.com/laforge/">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LaForge Master Limiter for MPC">
+  <meta property="og:description" content="Bring out the quieter details in your mix. Master on standalone MPC, with VST2 and VST3 for Mac and Windows included.">
+  <meta property="og:url" content="https://mpc.ruminantaudioworks.com/laforge/">
+  <meta property="og:image" content="https://mpc.ruminantaudioworks.com/assets/laforge-mpc.png">
+  <meta property="og:image:alt" content="LaForge limiter panel for MPC with loudness meters and controls">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../assets/analytics.css">
+  <script defer src="../assets/analytics.js"></script>
+  <style>
+    .intro { display:grid; grid-template-columns:minmax(0, 2fr) minmax(0, 3fr); align-items:center; gap:2rem; }
+    .intro h1 { font-size:clamp(3.8rem, 7vw, 5.8rem); }
+    .intro figure { margin:0; }
+    .intro img { display:block; width:100%; height:auto; border-radius:0.55rem; }
+    figcaption { margin-top:0.5rem; color:var(--muted); font-size:0.85rem; text-align:right; }
+    .intro .product-support { font-size:0.94rem; }
+    .guide { border-top:1px solid var(--divider); padding-top:2.5rem; }
+    .guide-content .guide-section:first-child { border:0; margin:0; padding:0; }
+    .downloads { display:grid; gap:1.5rem; grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .downloads .text-link { margin:0; font-weight:650; }
+    .downloads small { display:block; color:var(--muted); }
+    @media (max-width:54rem) {
+      .intro { grid-template-columns:minmax(0,1fr); padding-block:2.5rem; }
+      .intro-copy { max-width:54ch; }
+    }
+    @media (max-width:34rem) { .downloads { grid-template-columns:minmax(0,1fr); gap:0; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../" aria-label="RAW MPC home"><span>RAW</span> MPC</a>
+      <nav aria-label="Main navigation">
+        <a href="../#loader">Loader</a>
+        <a href="../#catalogue">Catalogue</a>
+        <a href="../docs/">Docs</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="wrap intro" aria-labelledby="product-name">
+      <div>
+        <p class="eyebrow">Master limiter for MPC</p>
+        <h1 id="product-name">LaForge</h1>
+        <p class="intro-copy">Bring up the tail of a snare, the room around a sample or the quieter notes in a bass line. Finish the mix on your MPC with the master limiter from TayPE.</p>
+        <div class="guide-actions">
+          <a class="primary-link" href="#download">Try free for 14 days <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://ruminantaudioworks.moonbase.sh/buy/laforge" aria-describedby="price refund-policy">Buy for £15 <span aria-hidden="true">→</span></a>
+        </div>
+        <p id="price" class="product-support">£15 at launch, then £29. One payment covers MPC, macOS and Windows.</p>
+        <p id="refund-policy" class="product-support">Please use the free 14-day trial to check LaForge works with your setup before you buy. <strong>We don’t offer refunds unless required by law.</strong> Your statutory rights are unaffected.</p>
+      </div>
+      <figure>
+        <a href="../assets/laforge-mpc.png"><img src="../assets/laforge-mpc.png" width="1280" height="628" alt="Enlarge the LaForge MPC panel. Input, Lift, gain reduction and loudness meters sit beside the limiter controls."></a>
+        <figcaption>MPC panel preview · Yellow faceplate</figcaption>
+      </figure>
+    </section>
+    <div class="wrap guide">
+      <nav class="guide-contents" aria-label="LaForge guide">
+        <p class="eyebrow">LaForge</p>
+        <ul>
+          <li><a href="#download">MPC downloads</a></li>
+          <li><a href="#activate">Activation</a></li>
+          <li><a href="#mix">Your first mix</a></li>
+          <li><a href="#desktop">Desktop downloads</a></li>
+          <li><a href="#releases">Release notes</a></li>
+          <li><a href="#support">Licence and support</a></li>
+        </ul>
+      </nav>
+      <div class="guide-content">
+        <section class="guide-section" id="download">
+          <h2>Download for standalone MPC</h2>
+          <p>Choose the ZIP for your MPC. The trial and paid licence use the same download.</p>
+          <div class="downloads">
+            <p><a class="text-link" href="https://github.com/taylormadeapps/raw-mpc-catalogue/releases/download/laforge-mpc-v1.0.0/LaForge-1.0.0-mpc-armv7.zip">Gen 1 MPC ↓</a><small>ARMv7 · Includes MPC One+</small></p>
+            <p><a class="text-link" href="https://github.com/taylormadeapps/raw-mpc-catalogue/releases/download/laforge-mpc-v1.0.0/LaForge-1.0.0-mpc-aarch64.zip">Gen 2 MPC ↓</a><small>AArch64 · Includes MPC One Gen 2</small></p>
+          </div>
+          <h3>MPC OS 3.10.1 and later</h3>
+          <ol>
+            <li>Unzip the download. Copy the entire <code>Ruminant Audio Works - VST - LaForge</code> folder, including <code>plugin.json</code>, into <code>VST2 Plugins</code> at the root of your SD card or USB stick.</li>
+            <li>In <strong>Menu → Preferences → Enhancements</strong>, turn on <strong>Enable Enhancements</strong> and <strong>External Plugin Support</strong>.</li>
+            <li>Save your project and restart your MPC. Choose LaForge from External Plugins in an effect slot.</li>
+          </ol>
+          <h3>RAW MPC Plugin Loader</h3>
+          <p>Open the <strong>RAW Catalogue</strong> in the loader, choose <strong>LaForge</strong> and tap <strong>Install</strong>. Save your project before restarting. Follow the <a href="../docs/stock.html">current setup guide</a> or the <a href="../docs/legacy.html">legacy guide for Gen 1 through MPC OS 3.9.1</a>. MPC OS 3.10.0 is unsupported.</p>
+        </section>
+        <section class="guide-section" id="activate">
+          <h2>Start your trial or activate</h2>
+          <p>LaForge is silent until activated. On a connected MPC, open <strong>System → Activate by QR code</strong>. Scan the code with your phone to start the 14-day trial or activate your licence.</p>
+          <h3>Keep the MPC offline</h3>
+          <ol>
+            <li>Connect one removable drive. In System, tap <strong>Export Device File</strong>.</li>
+            <li>On a connected device, upload <code>LaForge.dt</code> to the <a href="https://ruminantaudioworks.moonbase.sh/activate">RAW activation page</a>. Save <code>LaForge.mb</code> to the same drive.</li>
+            <li>Return the drive to your MPC and tap <strong>Import Licence File</strong> in System.</li>
+          </ol>
+        </section>
+        <section class="guide-section" id="mix">
+          <h2>Your first mix</h2>
+          <p>Put LaForge last on the master bus. Loop the loudest part of the track. Start with Drive at zero and turn Lift down, then bring it up slowly. Listen for the detail between kicks.</p>
+          <p>Add Drive and watch GR to see how much the limiter is taking off the peaks. Compare In LUFS and Out LUFS. Use Output Trim to turn the result down for a listening comparison.</p>
+          <p>Choose <strong>Fast</strong> for low latency while playing. For your final bounce, <strong>Quality</strong> adds true-peak limiting at −1.0 dBTP in Safe or −0.5 dBTP in Hot. Fast can exceed those levels.</p>
+        </section>
+        <section class="guide-section" id="desktop">
+          <h2>Desktop downloads</h2>
+          <p>Both installers include VST2 and VST3. Select VST2 for MPC Desktop and scan the VST2 folder before opening a hardware project. VST3 has a different identity and cannot replace the MPC instance.</p>
+          <div class="downloads">
+            <p><a class="text-link" href="https://ruminantaudioworks.moonbase.sh/api/customer/inventory/products/laforge/download/mac/latest">Download for Mac ↓</a><small>macOS 12+ · Apple silicon and Intel</small></p>
+            <p><a class="text-link" href="https://ruminantaudioworks.moonbase.sh/api/customer/inventory/products/laforge/download/windows/latest">Download for Windows ↓</a><small>Windows x64</small></p>
+          </div>
+        </section>
+        <section class="guide-section" id="releases">
+          <h2>Release notes</h2>
+          <h3>1.0.0 · Early Access</h3>
+          <p>LaForge brings Lift, Drive, automatic release and loudness metering to standalone MPC. The desktop editions include 12 factory presets. The MPC keeps its own faceplate colour and remembers the desktop colour when saving settings.</p>
+        </section>
+        <section class="guide-section" id="support">
+          <h2>Licence and support</h2>
+          <p>One perpetual licence includes three activations across MPC and desktop. Read the <a href="./EULA.md">Early Access licence terms</a>.</p>
+          <p>Payment and licensing are handled by <a href="https://moonbase.sh/">Moonbase</a>. RAW store accounts are for people aged 16 or over.</p>
+          <p>Need help? <a href="../#community">Get in touch</a> and we’ll reply within 7 days.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="footer-mark" href="https://taype.ruminantaudioworks.com/ruminant-audio-works/" aria-label="Ruminant Audio Works about page">
+        <img src="../assets/raw-logo.webp" alt="" width="240" height="295" loading="lazy" decoding="async">
+      </a>
+      <p class="footer-wordmark"><a href="https://taype.ruminantaudioworks.com/ruminant-audio-works/">Ruminant Audio Works</a> <span aria-hidden="true">·</span> South Downs, UK</p>
+      <p class="footer-copy"><a href="https://taype.ruminantaudioworks.com/ruminant-audio-works/#company-details">Ruminant Audio Works</a> Ltd. Company No. 16978494. Registered in England and Wales.</p>
+      <details class="analytics-preferences" hidden>
+        <summary>Analytics preferences</summary>
+        <div class="analytics-panel">
+          <p>Google Analytics uses cookies to count page views and ZIP download clicks. You can change your choice here at any time.</p>
+          <div class="analytics-actions">
+            <button type="button" data-analytics="allow">Allow analytics</button>
+            <button type="button" data-analytics="decline">Keep analytics off</button>
+          </div>
+          <p role="status"></p>
+        </div>
+      </details>
+    </div>
+  </footer>
+</body>
+</html>

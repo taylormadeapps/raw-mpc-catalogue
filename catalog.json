@@ -33,6 +33,17 @@
         "size": 274614405,
         "sha256": "4a8cdd75cb17df4c6279ecc33885c0092ac2033c2a7764c8c4e6055f2f9d460b"
       }
+    },
+    {
+      "id": "laforge",
+      "name": "LaForge",
+      "version": "1.0.0",
+      "arch": "armv7",
+      "asset": {
+        "url": "https://github.com/taylormadeapps/raw-mpc-catalogue/releases/download/laforge-mpc-v1.0.0/LaForge-1.0.0-mpc-armv7.zip",
+        "size": 3973761,
+        "sha256": "68c12e336e0538e5bc351749dd5b7de0a44b0da995811b772c4d3f97157288c8"
+      }
     }
   ]
 }

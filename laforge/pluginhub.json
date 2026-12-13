@@ -1,0 +1,14 @@
+{
+  "vendor": "Ruminant Audio Works",
+  "plugins": [
+    {
+      "name": "LaForge",
+      "version": "1.0.0",
+      "platform": "all",
+      "download_url": "https://mpc.ruminantaudioworks.com/laforge/#desktop",
+      "release_notes_url": "https://mpc.ruminantaudioworks.com/laforge/#releases",
+      "category": "Dynamics",
+      "subtype": "Limiter"
+    }
+  ]
+}
