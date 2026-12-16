@@ -21,7 +21,7 @@
   let choice;
   let tag;
   let tagReady = false;
-  let pageViewSent = false;
+  let emailReturnSent = false;
   let emailCampaign = null;
 
   try {
@@ -34,11 +34,10 @@
     window.dataLayer.push(arguments);
   }
 
-  function pageView() {
-    if (pageViewSent || !tagReady || choice !== 'allow') return;
-    pageViewSent = true;
-    gtag('event', 'page_view', { send_to: measurementId });
-    if (emailCampaign) gtag('event', 'download_email_return', {
+  function trackEmailReturn() {
+    if (!emailCampaign || emailReturnSent || !tagReady || choice !== 'allow') return;
+    emailReturnSent = true;
+    gtag('event', 'download_email_return', {
       send_to: measurementId, product: emailCampaign.campaign_name, platform_page: 'mpc',
     });
   }
@@ -48,7 +47,7 @@
     window[disableKey] = false;
     if (tag) {
       gtag('consent', 'update', { ...consent, analytics_storage: 'granted' });
-      pageView();
+      trackEmailReturn();
       return;
     }
 
@@ -67,10 +66,8 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = gtag;
     gtag('consent', 'default', consent);
-    gtag('consent', 'update', { ...consent, analytics_storage: 'granted' });
-    gtag('js', new Date());
-    gtag('config', measurementId, {
-      send_page_view: false,
+    // Apply the clean URL and host-only cookies before the tag can start.
+    gtag('set', {
       page_location: `${location.origin}${location.pathname}`,
       page_referrer: document.referrer ? new URL(document.referrer).origin : '',
       ...emailCampaign,
@@ -81,13 +78,16 @@
       cookie_expires: 7776000,
       cookie_update: false,
     });
+    gtag('consent', 'update', { ...consent, analytics_storage: 'granted' });
+    gtag('js', new Date());
+    gtag('config', measurementId); // The tag sends the only page view.
     tag = document.createElement('script');
     tag.async = true;
     tag.referrerPolicy = 'no-referrer';
     tag.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
     tag.addEventListener('load', () => {
       tagReady = true;
-      pageView();
+      trackEmailReturn();
     }, { once: true });
     document.head.append(tag);
   }
@@ -145,6 +145,15 @@
   document.addEventListener('auxclick', event => {
     if (event.button === 1) trackDownload(event);
   });
+
+  // Older MPC tags could create unprefixed cookies on the parent domain.
+  // Only expire that pair when the MPC stream cookie identifies it.
+  const legacySession = `_ga_${measurementId.slice(2)}`;
+  if (location.origin === productionOrigin && document.cookie.split(/;\s*/).some(cookie => cookie.startsWith(`${legacySession}=`))) {
+    for (const name of ['_ga', legacySession]) {
+      document.cookie = `${name}=; Domain=ruminantaudioworks.com; Path=/; Max-Age=0; Secure`;
+    }
+  }
 
   preferences.hidden = false;
   preferences.open = choice !== 'allow' && choice !== 'decline';
