@@ -75,8 +75,6 @@
 
     .harmonculus-actions { grid-area: actions; }
     .harmonculus-actions .guide-actions { align-items: flex-start; margin-top: 0; }
-    .harmonculus-purchase { flex: 1 1 min-content; }
-    .harmonculus-purchase .text-link { white-space: nowrap; }
 
     .harmonculus-small-print {
       max-width: 74ch;
@@ -223,6 +221,8 @@
     .referral-consent-actions button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
   </style>
   <link rel="stylesheet" href="../assets/analytics.css">
+  <link rel="stylesheet" href="../assets/checkout.css">
+  <script defer src="../assets/checkout.js"></script>
   <script defer src="../assets/analytics.js"></script>
   <script defer src="https://raw-download-links.edgeware.workers.dev/form.js"></script>
   <!-- Shared with the desktop page. Update the integrity hash when publishing changes to vault.js. -->
@@ -272,15 +272,20 @@
       <div class="harmonculus-actions">
         <div class="guide-actions">
           <a class="primary-link" href="#installation-guide">Download now <span aria-hidden="true">↓</span></a>
-          <div class="harmonculus-purchase">
-            <a class="text-link" aria-describedby="purchase-price purchase-includes" href="https://ruminantaudioworks.moonbase.sh/buy/harmonculus?currency=EUR">Buy Harmonculus <span aria-hidden="true">→</span></a>
+          <div class="checkout-actions" data-buy="Buy for {price}">
+            <div class="checkout-currencies" role="radiogroup" aria-label="Payment currency" hidden>
+              <label><input type="radio" name="currency" value="EUR" checked> EUR</label>
+              <label><input type="radio" name="currency" value="USD"> USD</label>
+            </div>
+            <a class="text-link" aria-describedby="purchase-price purchase-includes" href="https://ruminantaudioworks.moonbase.sh/buy/harmonculus?currency=EUR">View EUR price</a>
+            <a class="text-link" aria-describedby="purchase-price purchase-includes" href="https://ruminantaudioworks.moonbase.sh/buy/harmonculus?currency=USD">View USD price</a>
           </div>
         </div>
         <div class="raw-email-prompt" data-raw-email-prompt hidden>
           <a class="raw-email-open" href="#email-download-links" data-raw-email-open data-i18n="product.email.link">On your phone? Email yourself the download links.</a>
           <p class="raw-email-privacy" data-i18n="product.email.privacy">RAW will not store your email address or add you to a mailing list.</p>
         </div>
-        <p id="purchase-price" class="product-support">The launch price is a one-off payment of €24. The standard price will be €49.</p>
+        <p id="purchase-price" class="product-support"><span data-checkout-price role="status" data-price="One-off payment of {price}." data-launch="Launch price {price}. The standard price will be {standard}." data-unavailable="Live prices are unavailable. Check the price at checkout.">Choose a currency to see the price at checkout.</span></p>
         <p id="purchase-includes" class="product-support">One purchase includes MPC and desktop (macOS, Windows and Linux).</p>
         <p class="product-support"><a href="https://taype.ruminantaudioworks.com/harmonculus/eula/">Read the licence terms</a></p>
         <p class="product-support">All sales are final. Please use the generous 14-day free trial to make sure Harmonculus suits your needs and works with your system. This does not affect your statutory rights.</p>
